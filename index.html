@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOVA Motion Study</title>
+<style>
+:root { color-scheme: dark; font: 1rem/1.5 system-ui,sans-serif; background:#101020; color:#f7f4ff; }
+main { max-width: 44rem; padding: 1.1rem; margin: 5vh auto; }
+nav { display:flex; flex-wrap: wrap; gap:.5rem; margin-bottom:1rem; }
+a { color:#eee0ff; padding:.3rem .8rem; border:1px solid #8c78b9; border-radius:.4rem; }
+a:focus-visible { outline:.2rem solid #ffe7ad; }
+section { display:none; min-height:12rem; padding:1.6rem; border:1px solid #7193ac;
+  border-radius:.7rem; background:radial-gradient(ellipse at 90% 15%,#253c5a,#22213b 70%); }
+section:first-of-type { display:block; }
+main:has(section:target) section:not(:target) { display:none; }
+section:target { display:block; animation: arrive .45s ease-out; }
+@keyframes arrive { from { opacity:.3; transform:translateY(.6rem); } }
+@media (prefers-reduced-motion:reduce) { section:target { animation:none; } }
+</style>
+<main>
+<h1>NOVA Motion Study</h1>
+<nav aria-label="Storyboard frames">
+  <a href="#setup">Setup</a><a href="#motion">Motion</a><a href="#resolve">Resolve</a>
+</nav>
+<section id="setup"><h2>Setup</h2><p>Establish a cool palette and the focal point.</p></section>
+<section id="motion"><h2>Motion</h2><p>Shift attention using a short opacity and position transition.</p></section>
+<section id="resolve"><h2>Resolve</h2><p>Hold the final state for reading.</p></section>
+</main>
+</html>

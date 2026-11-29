@@ -16,6 +16,8 @@ main:has(section:target) section:not(:target) { display:none; }
 section:target { display:block; animation: arrive .45s ease-out; }
 @keyframes arrive { from { opacity:.3; transform:translateY(.6rem); } }
 @media (prefers-reduced-motion:reduce) { section:target { animation:none; } }
+canvas { width: min(100%, 15rem); display:block; margin-top:1rem; background:#252941; border-radius:.4rem; }
+label, input { display:block; margin:.5rem 0; }
 </style>
 <main>
 <h1>NOVA Motion Study</h1>
@@ -25,5 +27,11 @@ section:target { display:block; animation: arrive .45s ease-out; }
 <section id="setup"><h2>Setup</h2><p>Establish a cool palette and the focal point.</p></section>
 <section id="motion"><h2>Motion</h2><p>Shift attention using a short opacity and position transition.</p></section>
 <section id="resolve"><h2>Resolve</h2><p>Hold the final state for reading.</p></section>
+<label for="scrub">Procedural signal timeline</label>
+<input id="scrub" type="range" min="0" max="11.99" step=".01" value="0">
+<output id="marker" for="scrub">0.00 s</output>
+<canvas id="signal-canvas" width="1080" height="1920" aria-label="NOVA procedural signal preview"></canvas>
 </main>
+<script src="assets/signal.js"></script>
+<script src="preview.js"></script>
 </html>

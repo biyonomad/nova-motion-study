@@ -1,42 +1,16 @@
 # NOVA Motion Study
 
-A three-beat storyboard sketch for motion timing and accessible web interaction.
+Explore the original NOVA V2 procedural signal animation and synthesized score. The browser storyboard adds a frame scrubber for the recovered Canvas source.
 
-## Problem
+## Try it
 
-A timing experiment needs a simple way to inspect each beat and the transition into it.
+Open `index.html` in a desktop browser. Navigate the storyboard with its buttons and move the timeline slider to compare the six original signal states. The slider draws one frame per input without autoplay. Storyboard transitions honor reduced-motion preferences.
 
-## Features
+Run `python3 scripts/sound.py` to generate the original deterministic 12-second stereo score in `assets/nova-cues.wav`. The WAV is a local build product.
 
-Navigable storyboard states, CSS transitions, visible keyboard focus and reduced-motion behavior.
+## Scope
 
-## Technology
-
-HTML and CSS with system fonts.
-
-## Architecture
-
-Fragment navigation selects one panel. CSS responds to the selected panel and the browser’s reduced-motion preference.
-
-## Installation
-
-Open `index.html` in a current desktop browser.
-
-## Demo
-
-Use the setup, motion and resolve links. See `docs/storyboard.md` for the timing rationale.
-
-## Integrations and privacy
-
-All panels and styling were created for this sketch. The page loads from local files. This edition requires no account or service configuration.
-
-## Status and scope
-
-Showcase edition. The storyboard is an independently authored sketch informed by the NOVA experiment. Benchmark footage, music, render toolchain and compatibility measurements are outside the showcase.
-
-## Tests
-
-Select each link using a keyboard, check the corresponding panel, and repeat with reduced motion enabled.
+This release includes the original signal renderer and audio synthesis code. Full production framing, Three.js and GSAP runtime, HyperFrames registry components, rendered benchmark media and reference media remain outside the repository. The browser presentation uses ordinary HTML, Canvas, CSS and a local script.
 
 ## License
 
